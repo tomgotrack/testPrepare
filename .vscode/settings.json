@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "bsp_pwm.h": "c",
+        "gd32e23x_timer.h": "c"
+    }
+}
